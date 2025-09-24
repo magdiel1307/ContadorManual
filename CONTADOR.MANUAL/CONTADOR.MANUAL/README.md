@@ -1,0 +1,1 @@
+CONTADOR.MANUAL es una aplicación .NET MAUI
